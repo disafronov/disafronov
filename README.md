@@ -371,7 +371,7 @@ flowchart LR
     n105 -->|"template_sync"| n106
     n105 -->|"template_sync"| n107
     classDef template fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
-    classDef receiver fill:#f3f4f6,stroke:#9ca3af,color:#111827
+    classDef receiver fill:#dcfce7,stroke:#16a34a,color:#166534
 ```
 <!-- TEMPLATE-GRAPH:END -->
 
