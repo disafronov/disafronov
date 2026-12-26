@@ -81,7 +81,7 @@ def render(edges):
     nodes = sorted({item for source, target, _ in edges for item in (source, target)})
     sources = {source for source, _, _ in edges}
     ids = {name: f"n{i}" for i, name in enumerate(nodes)}
-    lines = ["\`\`\`mermaid", "flowchart LR"]
+    lines = ["```mermaid", "flowchart LR"]
     for name in nodes:
         # Node labels come from validated repository identifiers, not arbitrary Markdown.
         label = name.removeprefix(f"{OWNER}/")
@@ -93,7 +93,7 @@ def render(edges):
     lines.extend([
         "    classDef template fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px",
         "    classDef receiver fill:#f3f4f6,stroke:#9ca3af,color:#111827",
-        "\`\`\`",
+        "```",
     ])
     return "\n".join(lines)
 
