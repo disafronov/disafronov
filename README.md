@@ -246,20 +246,22 @@ flowchart LR
     click n102 "https://github.com/disafronov/template_sync-semantic-docker"
     n103["template_sync-semantic-npm"]:::receiver
     click n103 "https://github.com/disafronov/template_sync-semantic-npm"
-    n104["template_sync-semantic-shell"]:::receiver
-    click n104 "https://github.com/disafronov/template_sync-semantic-shell"
-    n105["template_sync-template"]:::template
-    click n105 "https://github.com/disafronov/template_sync-template"
-    n106["template_sync-template_sync"]:::receiver
-    click n106 "https://github.com/disafronov/template_sync-template_sync"
-    n107["update_list-sync"]:::receiver
-    click n107 "https://github.com/disafronov/update_list-sync"
-    n108["update_lists-template"]:::receiver
-    click n108 "https://github.com/disafronov/update_lists-template"
-    n109["upgrade-flux2-pr"]:::receiver
-    click n109 "https://github.com/disafronov/upgrade-flux2-pr"
-    n110["where-are-my-tools"]:::receiver
-    click n110 "https://github.com/disafronov/where-are-my-tools"
+    n104["template_sync-semantic-pypi"]:::receiver
+    click n104 "https://github.com/disafronov/template_sync-semantic-pypi"
+    n105["template_sync-semantic-shell"]:::receiver
+    click n105 "https://github.com/disafronov/template_sync-semantic-shell"
+    n106["template_sync-template"]:::template
+    click n106 "https://github.com/disafronov/template_sync-template"
+    n107["template_sync-template_sync"]:::receiver
+    click n107 "https://github.com/disafronov/template_sync-template_sync"
+    n108["update_list-sync"]:::receiver
+    click n108 "https://github.com/disafronov/update_list-sync"
+    n109["update_lists-template"]:::receiver
+    click n109 "https://github.com/disafronov/update_lists-template"
+    n110["upgrade-flux2-pr"]:::receiver
+    click n110 "https://github.com/disafronov/upgrade-flux2-pr"
+    n111["where-are-my-tools"]:::receiver
+    click n111 "https://github.com/disafronov/where-are-my-tools"
     n5 -->|"template_sync-ansible_project"| n1
     n5 -->|"template_sync-ansible_project"| n2
     n5 -->|"template_sync-ansible_project"| n3
@@ -321,9 +323,9 @@ flowchart LR
     n83 -->|"template_sync-semantic-basic"| n87
     n83 -->|"template_sync-semantic-basic"| n89
     n83 -->|"template_sync-semantic-basic"| n91
-    n83 -->|"template_sync-semantic-basic"| n105
-    n83 -->|"template_sync-semantic-basic"| n108
+    n83 -->|"template_sync-semantic-basic"| n106
     n83 -->|"template_sync-semantic-basic"| n109
+    n83 -->|"template_sync-semantic-basic"| n110
     n84 -->|"template_sync-semantic-debian"| n34
     n84 -->|"template_sync-semantic-debian"| n60
     n85 -->|"template_sync-semantic-docker"| n43
@@ -359,17 +361,18 @@ flowchart LR
     n89 -->|"template_sync-semantic-shell"| n81
     n89 -->|"template_sync-semantic-shell"| n90
     n89 -->|"template_sync-semantic-shell"| n95
-    n89 -->|"template_sync-semantic-shell"| n110
-    n105 -->|"template_sync"| n97
-    n105 -->|"template_sync"| n98
-    n105 -->|"template_sync"| n99
-    n105 -->|"template_sync"| n100
-    n105 -->|"template_sync"| n101
-    n105 -->|"template_sync"| n102
-    n105 -->|"template_sync"| n103
-    n105 -->|"template_sync"| n104
-    n105 -->|"template_sync"| n106
-    n105 -->|"template_sync"| n107
+    n89 -->|"template_sync-semantic-shell"| n111
+    n106 -->|"template_sync"| n97
+    n106 -->|"template_sync"| n98
+    n106 -->|"template_sync"| n99
+    n106 -->|"template_sync"| n100
+    n106 -->|"template_sync"| n101
+    n106 -->|"template_sync"| n102
+    n106 -->|"template_sync"| n103
+    n106 -->|"template_sync"| n104
+    n106 -->|"template_sync"| n105
+    n106 -->|"template_sync"| n107
+    n106 -->|"template_sync"| n108
     classDef template fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
     classDef receiver fill:#dcfce7,stroke:#16a34a,color:#166534
 ```
