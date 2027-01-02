@@ -150,118 +150,130 @@ flowchart LR
     click n54 "https://github.com/disafronov/godot-ci"
     n55["greed-is-not-good"]:::receiver
     click n55 "https://github.com/disafronov/greed-is-not-good"
-    n56["helm-charts"]:::receiver
-    click n56 "https://github.com/disafronov/helm-charts"
-    n57["home-assistant-addons"]:::receiver
-    click n57 "https://github.com/disafronov/home-assistant-addons"
-    n58["insister"]:::receiver
-    click n58 "https://github.com/disafronov/insister"
-    n59["kleidophoros"]:::receiver
-    click n59 "https://github.com/disafronov/kleidophoros"
-    n60["legion-wmi-power"]:::receiver
-    click n60 "https://github.com/disafronov/legion-wmi-power"
-    n61["local-test"]:::receiver
-    click n61 "https://github.com/disafronov/local-test"
-    n62["nginx-http2https-redirect"]:::receiver
-    click n62 "https://github.com/disafronov/nginx-http2https-redirect"
-    n63["ocs"]:::receiver
-    click n63 "https://github.com/disafronov/ocs"
-    n64["omniroute-hybrid-setup"]:::receiver
-    click n64 "https://github.com/disafronov/omniroute-hybrid-setup"
-    n65["omniroute-linux-slim"]:::receiver
-    click n65 "https://github.com/disafronov/omniroute-linux-slim"
-    n66["openclaw-assistant"]:::receiver
-    click n66 "https://github.com/disafronov/openclaw-assistant"
-    n67["openclaw-provider_opencode-decision"]:::receiver
-    click n67 "https://github.com/disafronov/openclaw-provider_opencode-decision"
-    n68["openclaw-runtime"]:::receiver
-    click n68 "https://github.com/disafronov/openclaw-runtime"
-    n69["opencode-memoir"]:::receiver
-    click n69 "https://github.com/disafronov/opencode-memoir"
-    n70["opencode-reconciler"]:::receiver
-    click n70 "https://github.com/disafronov/opencode-reconciler"
-    n71["opencode-runtime"]:::receiver
-    click n71 "https://github.com/disafronov/opencode-runtime"
-    n72["opencode-worker"]:::receiver
-    click n72 "https://github.com/disafronov/opencode-worker"
-    n73["opencode2-direnv"]:::receiver
-    click n73 "https://github.com/disafronov/opencode2-direnv"
-    n74["opencode2-memoir"]:::receiver
-    click n74 "https://github.com/disafronov/opencode2-memoir"
-    n75["pachca-file-sender"]:::receiver
-    click n75 "https://github.com/disafronov/pachca-file-sender"
-    n76["power-profiles-monitor"]:::receiver
-    click n76 "https://github.com/disafronov/power-profiles-monitor"
-    n77["power-sources-monitor"]:::receiver
-    click n77 "https://github.com/disafronov/power-sources-monitor"
-    n78["ptrace-ism"]:::receiver
-    click n78 "https://github.com/disafronov/ptrace-ism"
-    n79["python-logging-objects-with-schema"]:::receiver
-    click n79 "https://github.com/disafronov/python-logging-objects-with-schema"
-    n80["quickanddirty.work"]:::receiver
-    click n80 "https://github.com/disafronov/quickanddirty.work"
-    n81["rdiff-backup-wrapper"]:::receiver
-    click n81 "https://github.com/disafronov/rdiff-backup-wrapper"
-    n82["run-ansible-inventory"]:::receiver
-    click n82 "https://github.com/disafronov/run-ansible-inventory"
-    n83["semantic-basic-template"]:::template
-    click n83 "https://github.com/disafronov/semantic-basic-template"
-    n84["semantic-debian-template"]:::template
-    click n84 "https://github.com/disafronov/semantic-debian-template"
-    n85["semantic-docker-template"]:::template
-    click n85 "https://github.com/disafronov/semantic-docker-template"
-    n86["semantic-npm-template"]:::template
-    click n86 "https://github.com/disafronov/semantic-npm-template"
-    n87["semantic-pypi-template"]:::template
-    click n87 "https://github.com/disafronov/semantic-pypi-template"
-    n88["semantic-release"]:::receiver
-    click n88 "https://github.com/disafronov/semantic-release"
-    n89["semantic-shell-template"]:::template
-    click n89 "https://github.com/disafronov/semantic-shell-template"
-    n90["shell-tools"]:::receiver
-    click n90 "https://github.com/disafronov/shell-tools"
-    n91["simple-sandbox"]:::receiver
-    click n91 "https://github.com/disafronov/simple-sandbox"
-    n92["skilled"]:::receiver
-    click n92 "https://github.com/disafronov/skilled"
-    n93["sloths-inventory"]:::receiver
-    click n93 "https://github.com/disafronov/sloths-inventory"
-    n94["sopds"]:::receiver
-    click n94 "https://github.com/disafronov/sopds"
-    n95["ssl-refresher"]:::receiver
-    click n95 "https://github.com/disafronov/ssl-refresher"
-    n96["telegram-file-sender"]:::receiver
-    click n96 "https://github.com/disafronov/telegram-file-sender"
-    n97["template_sync-ansible_project"]:::receiver
-    click n97 "https://github.com/disafronov/template_sync-ansible_project"
-    n98["template_sync-ansible_role"]:::receiver
-    click n98 "https://github.com/disafronov/template_sync-ansible_role"
-    n99["template_sync-basic"]:::receiver
-    click n99 "https://github.com/disafronov/template_sync-basic"
-    n100["template_sync-semantic-basic"]:::receiver
-    click n100 "https://github.com/disafronov/template_sync-semantic-basic"
-    n101["template_sync-semantic-debian"]:::receiver
-    click n101 "https://github.com/disafronov/template_sync-semantic-debian"
-    n102["template_sync-semantic-docker"]:::receiver
-    click n102 "https://github.com/disafronov/template_sync-semantic-docker"
-    n103["template_sync-semantic-npm"]:::receiver
-    click n103 "https://github.com/disafronov/template_sync-semantic-npm"
-    n104["template_sync-semantic-pypi"]:::receiver
-    click n104 "https://github.com/disafronov/template_sync-semantic-pypi"
-    n105["template_sync-semantic-shell"]:::receiver
-    click n105 "https://github.com/disafronov/template_sync-semantic-shell"
-    n106["template_sync-template"]:::template
-    click n106 "https://github.com/disafronov/template_sync-template"
-    n107["template_sync-template_sync"]:::receiver
-    click n107 "https://github.com/disafronov/template_sync-template_sync"
-    n108["update_list-sync"]:::receiver
-    click n108 "https://github.com/disafronov/update_list-sync"
-    n109["update_lists-template"]:::receiver
-    click n109 "https://github.com/disafronov/update_lists-template"
-    n110["upgrade-flux2-pr"]:::receiver
-    click n110 "https://github.com/disafronov/upgrade-flux2-pr"
-    n111["where-are-my-tools"]:::receiver
-    click n111 "https://github.com/disafronov/where-are-my-tools"
+    n56["greed-is-not-good-client"]:::receiver
+    click n56 "https://github.com/disafronov/greed-is-not-good-client"
+    n57["greed-is-not-good-common"]:::receiver
+    click n57 "https://github.com/disafronov/greed-is-not-good-common"
+    n58["greed-is-not-good-server"]:::receiver
+    click n58 "https://github.com/disafronov/greed-is-not-good-server"
+    n59["helm-charts"]:::receiver
+    click n59 "https://github.com/disafronov/helm-charts"
+    n60["home-assistant-addons"]:::receiver
+    click n60 "https://github.com/disafronov/home-assistant-addons"
+    n61["insister"]:::receiver
+    click n61 "https://github.com/disafronov/insister"
+    n62["kleidophoros"]:::receiver
+    click n62 "https://github.com/disafronov/kleidophoros"
+    n63["legion-wmi-power"]:::receiver
+    click n63 "https://github.com/disafronov/legion-wmi-power"
+    n64["local-test"]:::receiver
+    click n64 "https://github.com/disafronov/local-test"
+    n65["nginx-http2https-redirect"]:::receiver
+    click n65 "https://github.com/disafronov/nginx-http2https-redirect"
+    n66["ocs"]:::receiver
+    click n66 "https://github.com/disafronov/ocs"
+    n67["omniroute-hybrid-setup"]:::receiver
+    click n67 "https://github.com/disafronov/omniroute-hybrid-setup"
+    n68["omniroute-linux-slim"]:::receiver
+    click n68 "https://github.com/disafronov/omniroute-linux-slim"
+    n69["openclaw-assistant"]:::receiver
+    click n69 "https://github.com/disafronov/openclaw-assistant"
+    n70["openclaw-provider_opencode-decision"]:::receiver
+    click n70 "https://github.com/disafronov/openclaw-provider_opencode-decision"
+    n71["openclaw-runtime"]:::receiver
+    click n71 "https://github.com/disafronov/openclaw-runtime"
+    n72["opencode-memoir"]:::receiver
+    click n72 "https://github.com/disafronov/opencode-memoir"
+    n73["opencode-reconciler"]:::receiver
+    click n73 "https://github.com/disafronov/opencode-reconciler"
+    n74["opencode-runtime"]:::receiver
+    click n74 "https://github.com/disafronov/opencode-runtime"
+    n75["opencode-worker"]:::receiver
+    click n75 "https://github.com/disafronov/opencode-worker"
+    n76["opencode2-direnv"]:::receiver
+    click n76 "https://github.com/disafronov/opencode2-direnv"
+    n77["opencode2-memoir"]:::receiver
+    click n77 "https://github.com/disafronov/opencode2-memoir"
+    n78["pachca-file-sender"]:::receiver
+    click n78 "https://github.com/disafronov/pachca-file-sender"
+    n79["power-profiles-monitor"]:::receiver
+    click n79 "https://github.com/disafronov/power-profiles-monitor"
+    n80["power-sources-monitor"]:::receiver
+    click n80 "https://github.com/disafronov/power-sources-monitor"
+    n81["ptrace-ism"]:::receiver
+    click n81 "https://github.com/disafronov/ptrace-ism"
+    n82["python-logging-objects-with-schema"]:::receiver
+    click n82 "https://github.com/disafronov/python-logging-objects-with-schema"
+    n83["quickanddirty.work"]:::receiver
+    click n83 "https://github.com/disafronov/quickanddirty.work"
+    n84["rdiff-backup-wrapper"]:::receiver
+    click n84 "https://github.com/disafronov/rdiff-backup-wrapper"
+    n85["run-ansible-inventory"]:::receiver
+    click n85 "https://github.com/disafronov/run-ansible-inventory"
+    n86["semantic-basic-template"]:::template
+    click n86 "https://github.com/disafronov/semantic-basic-template"
+    n87["semantic-debian-template"]:::template
+    click n87 "https://github.com/disafronov/semantic-debian-template"
+    n88["semantic-docker-template"]:::template
+    click n88 "https://github.com/disafronov/semantic-docker-template"
+    n89["semantic-npm-template"]:::template
+    click n89 "https://github.com/disafronov/semantic-npm-template"
+    n90["semantic-pypi-template"]:::template
+    click n90 "https://github.com/disafronov/semantic-pypi-template"
+    n91["semantic-release"]:::receiver
+    click n91 "https://github.com/disafronov/semantic-release"
+    n92["semantic-shell-template"]:::template
+    click n92 "https://github.com/disafronov/semantic-shell-template"
+    n93["shell-tools"]:::receiver
+    click n93 "https://github.com/disafronov/shell-tools"
+    n94["simple-sandbox"]:::receiver
+    click n94 "https://github.com/disafronov/simple-sandbox"
+    n95["skilled"]:::receiver
+    click n95 "https://github.com/disafronov/skilled"
+    n96["sloths-inventory"]:::receiver
+    click n96 "https://github.com/disafronov/sloths-inventory"
+    n97["sopds"]:::receiver
+    click n97 "https://github.com/disafronov/sopds"
+    n98["ssl-refresher"]:::receiver
+    click n98 "https://github.com/disafronov/ssl-refresher"
+    n99["symposion-client"]:::receiver
+    click n99 "https://github.com/disafronov/symposion-client"
+    n100["symposion-contract"]:::receiver
+    click n100 "https://github.com/disafronov/symposion-contract"
+    n101["symposion-server"]:::receiver
+    click n101 "https://github.com/disafronov/symposion-server"
+    n102["telegram-file-sender"]:::receiver
+    click n102 "https://github.com/disafronov/telegram-file-sender"
+    n103["template_sync-ansible_project"]:::receiver
+    click n103 "https://github.com/disafronov/template_sync-ansible_project"
+    n104["template_sync-ansible_role"]:::receiver
+    click n104 "https://github.com/disafronov/template_sync-ansible_role"
+    n105["template_sync-basic"]:::receiver
+    click n105 "https://github.com/disafronov/template_sync-basic"
+    n106["template_sync-semantic-basic"]:::receiver
+    click n106 "https://github.com/disafronov/template_sync-semantic-basic"
+    n107["template_sync-semantic-debian"]:::receiver
+    click n107 "https://github.com/disafronov/template_sync-semantic-debian"
+    n108["template_sync-semantic-docker"]:::receiver
+    click n108 "https://github.com/disafronov/template_sync-semantic-docker"
+    n109["template_sync-semantic-npm"]:::receiver
+    click n109 "https://github.com/disafronov/template_sync-semantic-npm"
+    n110["template_sync-semantic-pypi"]:::receiver
+    click n110 "https://github.com/disafronov/template_sync-semantic-pypi"
+    n111["template_sync-semantic-shell"]:::receiver
+    click n111 "https://github.com/disafronov/template_sync-semantic-shell"
+    n112["template_sync-template"]:::template
+    click n112 "https://github.com/disafronov/template_sync-template"
+    n113["template_sync-template_sync"]:::receiver
+    click n113 "https://github.com/disafronov/template_sync-template_sync"
+    n114["update_list-sync"]:::receiver
+    click n114 "https://github.com/disafronov/update_list-sync"
+    n115["update_lists-template"]:::receiver
+    click n115 "https://github.com/disafronov/update_lists-template"
+    n116["upgrade-flux2-pr"]:::receiver
+    click n116 "https://github.com/disafronov/upgrade-flux2-pr"
+    n117["where-are-my-tools"]:::receiver
+    click n117 "https://github.com/disafronov/where-are-my-tools"
     n5 -->|"template_sync-ansible_project"| n1
     n5 -->|"template_sync-ansible_project"| n2
     n5 -->|"template_sync-ansible_project"| n3
@@ -300,79 +312,85 @@ flowchart LR
     n33 -->|"template_sync-basic"| n47
     n33 -->|"template_sync-basic"| n48
     n33 -->|"template_sync-basic"| n52
-    n33 -->|"template_sync-basic"| n56
-    n33 -->|"template_sync-basic"| n57
-    n33 -->|"template_sync-basic"| n63
-    n33 -->|"template_sync-basic"| n80
+    n33 -->|"template_sync-basic"| n59
+    n33 -->|"template_sync-basic"| n60
+    n33 -->|"template_sync-basic"| n66
     n33 -->|"template_sync-basic"| n83
-    n83 -->|"template_sync-semantic-basic"| n5
-    n83 -->|"template_sync-semantic-basic"| n29
-    n83 -->|"template_sync-semantic-basic"| n49
-    n83 -->|"template_sync-semantic-basic"| n50
-    n83 -->|"template_sync-semantic-basic"| n51
-    n83 -->|"template_sync-semantic-basic"| n55
-    n83 -->|"template_sync-semantic-basic"| n61
-    n83 -->|"template_sync-semantic-basic"| n64
-    n83 -->|"template_sync-semantic-basic"| n66
-    n83 -->|"template_sync-semantic-basic"| n72
-    n83 -->|"template_sync-semantic-basic"| n78
-    n83 -->|"template_sync-semantic-basic"| n82
-    n83 -->|"template_sync-semantic-basic"| n84
-    n83 -->|"template_sync-semantic-basic"| n85
-    n83 -->|"template_sync-semantic-basic"| n86
-    n83 -->|"template_sync-semantic-basic"| n87
-    n83 -->|"template_sync-semantic-basic"| n89
-    n83 -->|"template_sync-semantic-basic"| n91
-    n83 -->|"template_sync-semantic-basic"| n106
-    n83 -->|"template_sync-semantic-basic"| n109
-    n83 -->|"template_sync-semantic-basic"| n110
-    n84 -->|"template_sync-semantic-debian"| n34
-    n84 -->|"template_sync-semantic-debian"| n60
-    n85 -->|"template_sync-semantic-docker"| n43
-    n85 -->|"template_sync-semantic-docker"| n44
-    n85 -->|"template_sync-semantic-docker"| n45
-    n85 -->|"template_sync-semantic-docker"| n53
-    n85 -->|"template_sync-semantic-docker"| n54
-    n85 -->|"template_sync-semantic-docker"| n58
-    n85 -->|"template_sync-semantic-docker"| n59
-    n85 -->|"template_sync-semantic-docker"| n62
-    n85 -->|"template_sync-semantic-docker"| n65
-    n85 -->|"template_sync-semantic-docker"| n68
-    n85 -->|"template_sync-semantic-docker"| n70
-    n85 -->|"template_sync-semantic-docker"| n71
-    n85 -->|"template_sync-semantic-docker"| n75
-    n85 -->|"template_sync-semantic-docker"| n88
-    n85 -->|"template_sync-semantic-docker"| n92
-    n85 -->|"template_sync-semantic-docker"| n93
-    n85 -->|"template_sync-semantic-docker"| n94
-    n85 -->|"template_sync-semantic-docker"| n96
-    n86 -->|"template_sync-semantic-npm"| n67
-    n86 -->|"template_sync-semantic-npm"| n69
-    n86 -->|"template_sync-semantic-npm"| n73
-    n86 -->|"template_sync-semantic-npm"| n74
-    n87 -->|"template_sync-semantic-pypi"| n40
-    n87 -->|"template_sync-semantic-pypi"| n79
-    n89 -->|"template_sync-semantic-shell"| n0
-    n89 -->|"template_sync-semantic-shell"| n32
-    n89 -->|"template_sync-semantic-shell"| n35
-    n89 -->|"template_sync-semantic-shell"| n41
-    n89 -->|"template_sync-semantic-shell"| n76
-    n89 -->|"template_sync-semantic-shell"| n77
-    n89 -->|"template_sync-semantic-shell"| n81
-    n89 -->|"template_sync-semantic-shell"| n90
-    n89 -->|"template_sync-semantic-shell"| n95
-    n89 -->|"template_sync-semantic-shell"| n111
-    n106 -->|"template_sync"| n97
-    n106 -->|"template_sync"| n98
-    n106 -->|"template_sync"| n99
-    n106 -->|"template_sync"| n100
-    n106 -->|"template_sync"| n101
-    n106 -->|"template_sync"| n102
-    n106 -->|"template_sync"| n103
-    n106 -->|"template_sync"| n104
-    n106 -->|"template_sync"| n105
-    n106 -->|"template_sync"| n107
-    n106 -->|"template_sync"| n108
+    n33 -->|"template_sync-basic"| n86
+    n86 -->|"template_sync-semantic-basic"| n5
+    n86 -->|"template_sync-semantic-basic"| n29
+    n86 -->|"template_sync-semantic-basic"| n49
+    n86 -->|"template_sync-semantic-basic"| n50
+    n86 -->|"template_sync-semantic-basic"| n51
+    n86 -->|"template_sync-semantic-basic"| n55
+    n86 -->|"template_sync-semantic-basic"| n57
+    n86 -->|"template_sync-semantic-basic"| n64
+    n86 -->|"template_sync-semantic-basic"| n67
+    n86 -->|"template_sync-semantic-basic"| n69
+    n86 -->|"template_sync-semantic-basic"| n75
+    n86 -->|"template_sync-semantic-basic"| n81
+    n86 -->|"template_sync-semantic-basic"| n85
+    n86 -->|"template_sync-semantic-basic"| n87
+    n86 -->|"template_sync-semantic-basic"| n88
+    n86 -->|"template_sync-semantic-basic"| n89
+    n86 -->|"template_sync-semantic-basic"| n90
+    n86 -->|"template_sync-semantic-basic"| n92
+    n86 -->|"template_sync-semantic-basic"| n94
+    n86 -->|"template_sync-semantic-basic"| n100
+    n86 -->|"template_sync-semantic-basic"| n112
+    n86 -->|"template_sync-semantic-basic"| n115
+    n86 -->|"template_sync-semantic-basic"| n116
+    n87 -->|"template_sync-semantic-debian"| n34
+    n87 -->|"template_sync-semantic-debian"| n63
+    n88 -->|"template_sync-semantic-docker"| n43
+    n88 -->|"template_sync-semantic-docker"| n44
+    n88 -->|"template_sync-semantic-docker"| n45
+    n88 -->|"template_sync-semantic-docker"| n53
+    n88 -->|"template_sync-semantic-docker"| n54
+    n88 -->|"template_sync-semantic-docker"| n56
+    n88 -->|"template_sync-semantic-docker"| n58
+    n88 -->|"template_sync-semantic-docker"| n61
+    n88 -->|"template_sync-semantic-docker"| n62
+    n88 -->|"template_sync-semantic-docker"| n65
+    n88 -->|"template_sync-semantic-docker"| n68
+    n88 -->|"template_sync-semantic-docker"| n71
+    n88 -->|"template_sync-semantic-docker"| n73
+    n88 -->|"template_sync-semantic-docker"| n74
+    n88 -->|"template_sync-semantic-docker"| n78
+    n88 -->|"template_sync-semantic-docker"| n91
+    n88 -->|"template_sync-semantic-docker"| n95
+    n88 -->|"template_sync-semantic-docker"| n96
+    n88 -->|"template_sync-semantic-docker"| n97
+    n88 -->|"template_sync-semantic-docker"| n99
+    n88 -->|"template_sync-semantic-docker"| n101
+    n88 -->|"template_sync-semantic-docker"| n102
+    n89 -->|"template_sync-semantic-npm"| n70
+    n89 -->|"template_sync-semantic-npm"| n72
+    n89 -->|"template_sync-semantic-npm"| n76
+    n89 -->|"template_sync-semantic-npm"| n77
+    n90 -->|"template_sync-semantic-pypi"| n40
+    n90 -->|"template_sync-semantic-pypi"| n82
+    n92 -->|"template_sync-semantic-shell"| n0
+    n92 -->|"template_sync-semantic-shell"| n32
+    n92 -->|"template_sync-semantic-shell"| n35
+    n92 -->|"template_sync-semantic-shell"| n41
+    n92 -->|"template_sync-semantic-shell"| n79
+    n92 -->|"template_sync-semantic-shell"| n80
+    n92 -->|"template_sync-semantic-shell"| n84
+    n92 -->|"template_sync-semantic-shell"| n93
+    n92 -->|"template_sync-semantic-shell"| n98
+    n92 -->|"template_sync-semantic-shell"| n117
+    n112 -->|"template_sync"| n103
+    n112 -->|"template_sync"| n104
+    n112 -->|"template_sync"| n105
+    n112 -->|"template_sync"| n106
+    n112 -->|"template_sync"| n107
+    n112 -->|"template_sync"| n108
+    n112 -->|"template_sync"| n109
+    n112 -->|"template_sync"| n110
+    n112 -->|"template_sync"| n111
+    n112 -->|"template_sync"| n113
+    n112 -->|"template_sync"| n114
     classDef template fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
     classDef receiver fill:#dcfce7,stroke:#16a34a,color:#166534
 ```
